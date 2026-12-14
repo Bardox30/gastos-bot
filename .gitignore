@@ -1,0 +1,12 @@
+# Secretos
+.env
+
+# Entorno y cachés
+.venv/
+venv/
+__pycache__/
+*.py[oc]
+
+# Base de datos (vive en ~/.gastos_bot/, pero por si acaso)
+*.db
+*.sqlite*
